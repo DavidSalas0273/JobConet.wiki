@@ -14,3 +14,15 @@ Edwin Santiago Urbina Ruiz - edwin.urbina@campusucc.edu.co
 
 
 David Alejandro Salas Ibarra - david.salas@campusucc.edu.co
+
+# Redes Profesionales
+
+Ingenieria de Requisitos 
+
+
+Segundo Semestre 
+
+
+Universidad cooperativa de Colombia campus Pasto
+
+
