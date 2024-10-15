@@ -7,6 +7,8 @@ Este enfoque exclusivo en ingeniería de software permitirá una mayor precisió
 
 
 # 1.2
+En nuestra documentación asignada se puede notar un contenido de 13 paginas que contiene tanto los requisitos funcionales y no funcionales como también los diagramas de clase y de contexto 
+En cuanto al apartado de los requisitos los tenemos divididos en en secciones que beneficie al entendimiento de esta documentación en el apartado de funcionales contamos con 70 requisitos y en no funcionales contamos con 71
 
 
 # 1.3 AUDIENCIA PREVISTA 
