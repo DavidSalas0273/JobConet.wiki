@@ -10,7 +10,7 @@
 
 
 
-2.3 CLASE Y CARACTERISTICAS
+# 2.3 CLASE Y CARACTERISTICAS
 
 Usuario
 Crea y Gestiona tu Perfil Profesional: Tienes la posibilidad de crear un perfil profesional, actualizarlo y gestionar tus conexiones con otros profesionales del sector.
@@ -25,3 +25,17 @@ Empresa
 Publicación de Ofertas de Trabajo: Las empresas pueden publicar ofertas de empleo y revisar las postulaciones recibidas.
 
 Gestión de Procesos de Selección: Facilitan la gestión de los procesos de selección y tienen interacción directa con los candidatos interesados.
+
+
+# 2.4 ENTORNO OPERATIVO
+
+
+Conexión a Internet: Obviamente, cualquier usuario necesitará acceso a internet para navegar y usar la plataforma.
+
+Navegador Web: La plataforma debe funcionar en navegadores populares como Chrome, Firefox, Safari o Edge.
+
+Dispositivos: Debe ser accesible desde computadoras, tablets y teléfonos inteligentes, ofreciendo una experiencia fluida en cualquier dispositivo.
+
+Sistema Operativo: Compatible con Windows, macOS, Android e iOS.
+
+Correo Electrónico o Cuenta de Red Social: Los usuarios necesitarán un correo o una cuenta social para registrarse.
