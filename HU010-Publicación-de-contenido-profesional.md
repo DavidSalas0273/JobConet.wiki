@@ -1,1 +1,31 @@
 # 4.1.10 Publicación de contenido profesional
+
+## Descripción
+Como usuario de la plataforma, quiero poder publicar diferentes tipos de contenido profesional para compartir conocimientos, logros y actualizaciones con mi red.
+
+
+## Criterios de Aceptación
+
+
+1.	Debe haber un botón o área claramente visible para "Crear publicación" en la página principal o en el perfil del usuario.
+
+
+2.	El usuario debe poder elegir entre diferentes tipos de contenido: texto, imagen, video, documento o artículo largo.
+
+
+3.	Para publicaciones de texto, debe haber un editor rico que permita dar formato básico (negrita, cursiva, viñetas, etc.).
+
+
+4.	Debe ser posible agregar hasta 10 imágenes a una publicación, con una opción para reorganizarlas.
+
+
+5.	Para videos, el sistema debe soportar la carga directa o la inserción de enlaces de plataformas populares (YouTube, Vimeo).
+
+
+6.	Debe haber una opción para agregar hashtags a la publicación para mejorar la visibilidad.
+
+
+7.	El usuario debe poder etiquetar a otros usuarios o empresas en su publicación.
+
+
+8.	Antes de publicar, debe haber una opción para previsualizar cómo se verá el contenido.
