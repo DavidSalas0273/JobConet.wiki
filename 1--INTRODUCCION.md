@@ -48,6 +48,6 @@ Facilitar la visibilidad de perfiles técnicos mediante una plataforma que desta
 Relación con los objetivos corporativos o estrategias comerciales: Este software está alineado con los objetivos comerciales de las empresas tecnológicas que desean mantenerse competitivas al atraer talento de ingeniería de software altamente calificado. En un mercado donde la demanda de ingenieros de software sigue creciendo, esta plataforma permite a las empresas encontrar y contratar el talento adecuado más rápido, alineándose con la estrategia corporativa de innovación y crecimiento en tecnología.
 
 
-# 1.5
+# 1.5 REFERENCIAS
  1. template SRS
  2. essencial scrum
