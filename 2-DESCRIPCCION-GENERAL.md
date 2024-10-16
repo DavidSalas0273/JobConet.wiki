@@ -7,3 +7,7 @@
 
 # 2.2 FUNCIONES DEL PRODUCTO
 ![image](https://github.com/user-attachments/assets/22836560-4380-428c-a96a-128a9a131d89)
+
+
+
+2.3 CLASE Y CARACTERISTICAS
