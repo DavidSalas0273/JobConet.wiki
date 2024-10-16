@@ -5,6 +5,8 @@
 Como usuario de la plataforma, quiero poder integrar mi cuenta con otros servicios y plataformas profesionales para centralizar mi presencia en línea y mejorar mi experiencia en la red.
 
 
+![image](https://github.com/user-attachments/assets/d3fc4b04-8e0c-48cd-b429-d8d675443303)
+
 
 
 ## Criterios de Aceptación
