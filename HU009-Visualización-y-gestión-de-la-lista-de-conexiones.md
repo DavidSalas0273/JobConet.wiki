@@ -4,7 +4,8 @@
 Como usuario de la plataforma, quiero poder ver y gestionar mi lista de conexiones para mantener organizada mi red profesional.
 
 
-![image](https://github.com/user-attachments/assets/cdb4741d-5672-4492-ba27-5037ad4f2404)
+![image](https://github.com/user-attachments/assets/3328b81d-3c8f-4fe2-831a-986a53d38015)
+
 
 
 
