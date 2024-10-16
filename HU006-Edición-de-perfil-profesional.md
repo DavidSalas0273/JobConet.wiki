@@ -8,6 +8,12 @@ Como usuario con un perfil existente, quiero poder editar y actualizar fácilmen
 
 ![image](https://github.com/user-attachments/assets/b4ad9e1c-339c-459f-bf62-a71773ee46b1)
 
+![image](https://github.com/user-attachments/assets/d8201549-9e13-4eb7-a236-5c53b9336df8)
+
+
+![image](https://github.com/user-attachments/assets/9bbe4924-b8da-47ba-b0b4-dba1f0c46f56)
+
+
 
 
 ## Criterios de Aceptación
