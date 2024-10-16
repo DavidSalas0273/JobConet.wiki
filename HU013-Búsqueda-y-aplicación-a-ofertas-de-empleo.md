@@ -4,6 +4,9 @@
 Como usuario en búsqueda de oportunidades laborales, quiero poder buscar y aplicar a ofertas de empleo relevantes directamente desde la plataforma.
 
 
+![image](https://github.com/user-attachments/assets/01b98ee6-d332-4dfa-a7e5-969216167d0f)
+
+
 
 ## Criterios de Aceptación
 1.	Debe haber una sección específica en la plataforma para "Ofertas de empleo".
