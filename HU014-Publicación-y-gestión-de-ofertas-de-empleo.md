@@ -4,6 +4,9 @@
 Como reclutador o representante de una empresa, quiero poder publicar y gestionar ofertas de empleo en la plataforma para atraer candidatos calificados.
 
 
+![image](https://github.com/user-attachments/assets/bf7687c4-9b65-45d2-ad78-6f469c4f2be8)
+
+
 ## Criterios de Aceptación
 1.	Debe haber una sección específica para "Gestión de ofertas de empleo" en el perfil de la empresa.
 
