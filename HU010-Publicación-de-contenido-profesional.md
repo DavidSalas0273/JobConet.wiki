@@ -1,4 +1,4 @@
-# 4.1.4 Publicación de contenido profesional
+# 4.2.4 Publicación de contenido profesional
 
 ## Descripción
 Como usuario de la plataforma, quiero poder publicar diferentes tipos de contenido profesional para compartir conocimientos, logros y actualizaciones con mi red.
