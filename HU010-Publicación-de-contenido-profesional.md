@@ -3,6 +3,8 @@
 ## Descripción
 Como usuario de la plataforma, quiero poder publicar diferentes tipos de contenido profesional para compartir conocimientos, logros y actualizaciones con mi red.
 
+![image](https://github.com/user-attachments/assets/d329046f-62ab-40c8-b896-599f15867586)
+
 
 ## Criterios de Aceptación
 
