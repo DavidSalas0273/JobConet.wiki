@@ -4,6 +4,10 @@
 Como usuario de la plataforma, quiero poder enviar y recibir mensajes directos a/de mis conexiones para facilitar la comunicación profesional.
 
 
+![image](https://github.com/user-attachments/assets/7d6d357b-1c12-4695-a47c-08c4b949b3f9)
+
+
+
 ## Criterios de Aceptación
 1.	Debe haber un icono o botón claramente visible para acceder a la bandeja de mensajes desde cualquier página de la plataforma.
 
