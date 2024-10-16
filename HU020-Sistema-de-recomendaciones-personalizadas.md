@@ -4,6 +4,10 @@
 Como usuario de la plataforma, quiero recibir recomendaciones personalizadas de conexiones, ofertas de empleo y contenido relevante para maximizar el valor de mi experiencia en la red profesional.
 
 
+![image](https://github.com/user-attachments/assets/ce3d3ae0-0dff-43e3-b903-06ac629d61c1)
+
+
+
 ## Criterios de Aceptación
 
 
