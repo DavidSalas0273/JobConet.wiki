@@ -8,6 +8,11 @@ Como usuario nuevo, quiero poder registrarme en la plataforma utilizando mis cue
 
 
 
+![image](https://github.com/user-attachments/assets/1053203f-bed7-4fef-80ed-c0cc2ad6e78f)
+
+
+
+
 ## Criterios de Aceptación
 
 
