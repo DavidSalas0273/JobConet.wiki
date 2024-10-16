@@ -5,6 +5,16 @@
 Como usuario de la plataforma, quiero tener acceso a análisis y estadísticas detalladas de mi perfil para entender mejor mi presencia en línea y el impacto de mis actividades en la red profesional.
 
 
+
+
+![image](https://github.com/user-attachments/assets/b6f5882c-0510-48fb-8232-79b9b34e585e)
+
+
+
+
+
+
+
 ## Criterios de Aceptación
 
 
