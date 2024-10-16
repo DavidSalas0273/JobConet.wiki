@@ -6,6 +6,10 @@
 Como usuario registrado, quiero poder activar la autenticación de dos factores en mi cuenta para aumentar la seguridad de mi información profesional.
 
 
+![image](https://github.com/user-attachments/assets/eb532145-9438-4b24-8a01-b2f17ac1f3c3)
+
+
+
 ## Criterios de Aceptación
 
 
