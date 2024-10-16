@@ -6,6 +6,9 @@
 Como usuario con un perfil existente, quiero poder editar y actualizar fácilmente la información de mi perfil profesional para mantenerlo al día con mis logros y experiencias más recientes.
 
 
+![image](https://github.com/user-attachments/assets/b4ad9e1c-339c-459f-bf62-a71773ee46b1)
+
+
 
 ## Criterios de Aceptación
 
