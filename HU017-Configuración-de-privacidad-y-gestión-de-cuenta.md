@@ -5,6 +5,10 @@ Como usuario de la plataforma, quiero poder gestionar mi configuración de priva
 
 
 
+![image](https://github.com/user-attachments/assets/79a7eb0c-e206-4509-8e26-77b558366260)
+
+
+
 ## Criterios de Aceptación
 
 
