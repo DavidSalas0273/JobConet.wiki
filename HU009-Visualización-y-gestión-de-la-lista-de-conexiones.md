@@ -1,4 +1,4 @@
-# 4.1.9 Visualización y gestión de la lista de conexiones
+# 4.2.9 Visualización y gestión de la lista de conexiones
 
 ## Descripción
 Como usuario de la plataforma, quiero poder ver y gestionar mi lista de conexiones para mantener organizada mi red profesional.
