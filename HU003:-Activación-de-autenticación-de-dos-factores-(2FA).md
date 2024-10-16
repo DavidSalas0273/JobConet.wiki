@@ -9,6 +9,9 @@ Como usuario registrado, quiero poder activar la autenticación de dos factores 
 ![image](https://github.com/user-attachments/assets/eb532145-9438-4b24-8a01-b2f17ac1f3c3)
 
 
+![image](https://github.com/user-attachments/assets/8108198b-6f41-40ab-ae6d-e1adf04f7d06)
+
+
 
 ## Criterios de Aceptación
 
