@@ -5,6 +5,8 @@
 Como usuario de la plataforma, quiero poder integrar mi cuenta con otros servicios y plataformas profesionales para centralizar mi presencia en línea y mejorar mi experiencia en la red.
 
 
+
+
 ## Criterios de Aceptación
 
 
