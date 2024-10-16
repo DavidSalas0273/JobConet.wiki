@@ -1,4 +1,4 @@
-#4.1.13 Búsqueda y aplicación a ofertas de empleo
+#4.2.7 Búsqueda y aplicación a ofertas de empleo
 
 ## Descripción
 Como usuario en búsqueda de oportunidades laborales, quiero poder buscar y aplicar a ofertas de empleo relevantes directamente desde la plataforma.
