@@ -6,7 +6,7 @@ El propósito de la aplicación será conectar ingenieros en software con oportu
 Este enfoque exclusivo en ingeniería de software permitirá una mayor precisión en las recomendaciones de empleo, conectando a los candidatos con empresas que busquen perfiles técnicos muy específicos y, al mismo tiempo, creando una comunidad especializada para fomentar conexiones y aprendizaje entre colegas del mismo campo.
 
 
-# 1.2
+# 1.2 CONVENCIONES
  
 NO APLICA
 
