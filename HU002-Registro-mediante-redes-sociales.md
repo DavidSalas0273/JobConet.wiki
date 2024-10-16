@@ -8,7 +8,7 @@ Como usuario nuevo, quiero poder registrarme en la plataforma utilizando mis cue
 
 
 
-Criterios de Aceptación
+## Criterios de Aceptación
 
 
 1.	El sistema debe ofrecer opciones para registrarse utilizando cuentas de Google, Facebook y LinkedIn.
