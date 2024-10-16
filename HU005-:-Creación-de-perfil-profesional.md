@@ -4,6 +4,10 @@
 Como usuario registrado, quiero poder crear mi perfil profesional completo para mostrar mi experiencia, habilidades y logros a otros usuarios de la plataforma.
 
 
+![image](https://github.com/user-attachments/assets/2429d6e3-e313-4d4b-92c7-bbe2f50c8dab)
+
+
+
 ## Criterios de Aceptación
 1.	El formulario de perfil debe incluir campos para: nombre completo, título profesional, resumen/biografía, experiencia laboral, educación, habilidades y certificaciones.
 
