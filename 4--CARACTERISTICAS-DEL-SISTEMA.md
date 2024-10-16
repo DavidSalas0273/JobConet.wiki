@@ -1,7 +1,10 @@
 # 4.1 REGISTRO DE USUARIO
 
 
+
 HU 001-Registro mediante correo electrónico
+
+HU 001.1 HU-01.1 -Tratamiento de datos personales de usuarios
 
 
 HU 002-Registro mediante redes sociales
