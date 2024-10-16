@@ -36,3 +36,16 @@ Como usuario de la plataforma, quiero poder ver y gestionar mi lista de conexion
 
 
 10.	El sistema debe permitir al usuario ajustar la visibilidad de su lista de conexiones (pública, solo conexiones, privada).
+
+
+9.	El usuario debe poder elegir la audiencia de la publicación (público, solo conexiones, personalizado).
+
+
+10.	Debe haber una opción para programar la publicación para una fecha y hora futuras.
+
+
+11.	Después de publicar, el usuario debe poder editar o eliminar su publicación.
+
+
+12.	El sistema debe mostrar estadísticas básicas sobre el alcance e interacciones de cada publicación.
+
