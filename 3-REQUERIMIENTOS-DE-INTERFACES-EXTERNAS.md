@@ -1,5 +1,6 @@
 # 3.1 INTERFAS DE USUARIO 
 
+![image](https://github.com/user-attachments/assets/1910f188-6eba-4c09-a10d-7d53b212640d)
 
 
 
