@@ -1,4 +1,4 @@
-# 4.2.8 Gestión de solicitudes de conexión recibidas
+# 4.2.2 Gestión de solicitudes de conexión recibidas
 
 ## Descripción
 Como usuario de la plataforma, quiero poder ver y gestionar las solicitudes de conexión que he recibido para decidir a quién agregar a mi red profesional.
