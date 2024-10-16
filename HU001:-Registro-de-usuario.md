@@ -8,11 +8,10 @@ Como usuario nuevo, quiero poder registrarme en la plataforma utilizando mi dire
 
 
 
-![image](https://github.com/user-attachments/assets/985190a8-553c-472a-9a68-ef60751a999a)
 
 
 
-Criterios de Aceptación
+## Criterios de Aceptación
 
 
 1.	El formulario de registro debe incluir campos obligatorios como nombre completo, correo electrónico y contraseña.
