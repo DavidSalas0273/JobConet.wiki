@@ -4,6 +4,8 @@
 ## Descripción
 Como usuario de la plataforma, quiero poder enviar solicitudes de conexión a otros profesionales para expandir mi red de contactos.
 
+![image](https://github.com/user-attachments/assets/3faf7c44-a79b-4bc2-9cc0-b5b8b32521c3)
+
 
 
 ## Criterios de Aceptación
