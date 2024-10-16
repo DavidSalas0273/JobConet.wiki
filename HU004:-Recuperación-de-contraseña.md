@@ -7,6 +7,12 @@ Como usuario registrado, quiero poder recuperar mi contraseña en caso de olvida
 
 
 
+
+![image](https://github.com/user-attachments/assets/83bacd1e-0f36-47af-bfd1-ad5253820c12)
+
+
+
+
 ## Criterios de Aceptación
 
 
