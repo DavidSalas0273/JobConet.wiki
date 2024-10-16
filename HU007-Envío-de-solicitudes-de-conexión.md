@@ -1,4 +1,4 @@
-# 4.1.7 Envío de solicitudes de conexión
+# 4.2.7 Envío de solicitudes de conexión
 
 
 ## Descripción
