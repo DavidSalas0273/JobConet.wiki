@@ -6,6 +6,9 @@
 Como usuario de la plataforma, quiero poder buscar y explorar perfiles de empresas para informarme sobre potenciales empleadores, clientes o socios comerciales.
 
 
+![image](https://github.com/user-attachments/assets/4d2e61fd-c22f-4bb1-b4e3-94479cfd4223)
+
+
 ## Criterios de Aceptación
 
 
