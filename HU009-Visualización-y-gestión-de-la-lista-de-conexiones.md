@@ -4,6 +4,10 @@
 Como usuario de la plataforma, quiero poder ver y gestionar mi lista de conexiones para mantener organizada mi red profesional.
 
 
+![image](https://github.com/user-attachments/assets/cdb4741d-5672-4492-ba27-5037ad4f2404)
+
+
+
 
 ## Criterios de Aceptación
 
