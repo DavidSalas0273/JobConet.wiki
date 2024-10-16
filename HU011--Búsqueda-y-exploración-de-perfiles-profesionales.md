@@ -4,6 +4,9 @@
 ## Descripción
 Como usuario de la plataforma, quiero poder buscar y explorar perfiles de otros profesionales para encontrar potenciales conexiones, colaboradores o candidatos.
 
+![image](https://github.com/user-attachments/assets/d371a726-fe5e-41b7-bc95-67a5e6541741)
+
+
 
 ## Criterios de Aceptación
 
