@@ -5,6 +5,9 @@ Como usuario de la plataforma, quiero poder ver y gestionar las solicitudes de c
 
 
 
+![image](https://github.com/user-attachments/assets/b9030743-29ed-4937-b473-bd5da1584b06)
+
+
 
 
 ## Criterios de Aceptación
