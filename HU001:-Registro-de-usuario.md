@@ -1,4 +1,4 @@
-# 4.1.1 REGISTRO DE USUARIO
+# 4.1.1 Registro de usuario
 
 ##  Descripción
 
