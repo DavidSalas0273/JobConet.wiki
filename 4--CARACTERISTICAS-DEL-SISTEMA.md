@@ -21,13 +21,43 @@ HU 006
 
 # 4.2 BUSQUEDA Y PUBLICACIONES
 
-HU 0
-HU 0
-HU 0
-HU 0
-HU 0
-HU 0
-HU 0
-HU 0
-HU 0
-HU 0
+HU 007
+
+
+HU 008
+
+
+HU 009
+
+
+HU 010
+
+
+HU 011
+
+
+HU 012
+
+
+HU 013
+
+
+HU 014
+
+
+HU 015
+
+
+HU 016
+
+
+HU 017
+
+
+HU 018
+
+
+HU 019
+
+
+HU 020
