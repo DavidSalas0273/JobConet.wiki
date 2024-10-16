@@ -1,4 +1,4 @@
-# 4.1.12 Búsqueda y exploración de perfiles de empresas
+# 4.2.6 Búsqueda y exploración de perfiles de empresas
 
 
 
