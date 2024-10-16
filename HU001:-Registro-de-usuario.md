@@ -6,6 +6,7 @@
 Como usuario nuevo, quiero poder registrarme en la plataforma utilizando mi dirección de correo electrónico para crear una cuenta y acceder a las funcionalidades profesionales.
 
 
+![image](https://github.com/user-attachments/assets/2c3c02d7-b857-4b92-be0f-4ba35023fa39)
 
 
 
