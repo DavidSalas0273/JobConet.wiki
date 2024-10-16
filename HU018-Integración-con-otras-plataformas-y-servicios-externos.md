@@ -1,4 +1,4 @@
-4.2.12 Integración con otras plataformas y servicios externos
+# 4.2.12 Integración con otras plataformas y servicios externos
 
 
 ## Descripción
