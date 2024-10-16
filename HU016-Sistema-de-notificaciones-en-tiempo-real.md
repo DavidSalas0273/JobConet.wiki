@@ -3,6 +3,11 @@
 ## Descripción
 Como usuario de la plataforma, quiero recibir notificaciones en tiempo real sobre actividades relevantes para mantenerme informado y conectado con mi red 
 
+
+![image](https://github.com/user-attachments/assets/1d2f8e26-0f04-4db0-9de0-4d09129c0b0f)
+
+
+
 ## Criterios de Aceptación
 
 
