@@ -24,43 +24,43 @@ HU 006-Edición de perfil profesional
 
 # 4.2 BUSQUEDA Y PUBLICACIONES
 
-HU 001-Envío de solicitudes de conexión
+HU 007-Envío de solicitudes de conexión
 
 
-HU 002-Gestión de solicitudes de conexión recibidas
+HU 008-Gestión de solicitudes de conexión recibidas
 
 
-HU 003-Visualización y gestión de la lista de conexiones
+HU 009-Visualización y gestión de la lista de conexiones
 
 
-HU 004-Publicación de contenido profesional
+HU 010-Publicación de contenido profesional
 
 
-HU 005-Búsqueda y exploración de perfiles profesionales
+HU 011-Búsqueda y exploración de perfiles profesionales
 
 
-HU 006-Búsqueda y exploración de perfiles de empresas
+HU 012-Búsqueda y exploración de perfiles de empresas
 
 
-HU 007Búsqueda y aplicación a ofertas de empleo
+HU 013-Búsqueda y aplicación a ofertas de empleo
 
 
-HU 008-Publicación y gestión de ofertas de empleo
+HU 014-Publicación y gestión de ofertas de empleo
 
 
-HU 009-Sistema de mensajería directa
+HU 015-Sistema de mensajería directa
 
 
-HU 010-Sistema de notificaciones en tiempo real
+HU 016-Sistema de notificaciones en tiempo real
 
 
-HU 011-Configuración de privacidad y gestión de cuenta
+HU 017-Configuración de privacidad y gestión de cuenta
 
 
-HU 012-Integración con otras plataformas y servicios externos
+HU 018-Integración con otras plataformas y servicios externos
 
 
-HU 013-Análisis y estadísticas del perfil profesional
+HU 019-Análisis y estadísticas del perfil profesional
 
 
-HU 014-Sistema de recomendaciones personalizadas
+HU 020-Sistema de recomendaciones personalizadas
