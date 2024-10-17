@@ -1,5 +1,5 @@
 # 2.1 PERSPECTIVA DEL PRODUCTO
-![image](https://github.com/user-attachments/assets/a88c3bba-4ce9-4cbc-bf3a-c7c97e353934)
+![image](https://github.com/user-attachments/assets/024237d0-eb6e-491c-bed4-f64a9392d28c)
 
 
 
