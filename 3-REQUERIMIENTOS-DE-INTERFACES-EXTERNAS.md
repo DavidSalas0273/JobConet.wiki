@@ -16,8 +16,9 @@ Autenticación de Usuarios
 Autenticación mediante Google y Facebook (OAuth): La plataforma permite el registro y la autenticación de usuarios a través de sus cuentas de Google y Facebook. Esta integración es fundamental para ofrecer múltiples opciones de registro, facilitando el acceso a nuevos usuarios.
 
 
-Integraciones Laborales
-Integración con Xing (Xing API): Los usuarios pueden importar fácilmente sus perfiles laborales desde Xing, lo que incluye experiencia profesional, habilidades y recomendaciones. Esta funcionalidad no solo acelera el proceso de registro, sino que también enriquece la calidad de los perfiles de usuario.
+Los usuarios pueden importar fácilmente sus perfiles laborales desde LinkedIn. LinkedIn API, más específicamente el LinkedIn Profile API., lo que incluye experiencia profesional, habilidades y recomendaciones. Esta funcionalidad no solo acelera el proceso de registro, sino que también enriquece la calidad de los perfiles de usuario.
+
+Con esto, la plataforma se conectará a LinkedIn, permitiendo una integración más directa con los datos laborales relevantes para los usuarios.
 
 
 Integración con Plataformas de Empleo (Indeed API, Glassdoor API): La plataforma permite recibir y compartir ofertas de empleo de Indeed y Glassdoor, ampliando el alcance de las publicaciones de trabajo de las empresas que utilizan nuestros servicios.
