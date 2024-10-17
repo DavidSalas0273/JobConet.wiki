@@ -6,7 +6,7 @@
 
 
 # 2.2 FUNCIONES DEL PRODUCTO
-![image](https://github.com/user-attachments/assets/9a99464f-c22d-4eab-acfb-4b21c30d9946)
+![image](https://github.com/user-attachments/assets/1ccd9239-3446-4ffc-90c7-37105209bdce)
 
 
 
