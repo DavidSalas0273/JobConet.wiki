@@ -40,11 +40,11 @@ CRM para Gestión de Relación con el Usuario (Salesforce, HubSpot): Las empresa
 # 3.5 INTERFAS DE COMUNICACION 
 
 Seguridad en la Plataforma
-Autenticación Segura: Cuando te registras o inicias sesión usando Google, Facebook o Xing, nuestra plataforma utiliza HTTPS. Esto significa que tus datos, como tus credenciales, se transmiten de forma segura y están protegidos mediante cifrado, manteniendo tu información a salvo.
+Autenticación Segura: Cuando te registras o inicias sesión usando Google, Facebook o Linkening, nuestra plataforma utiliza HTTPS. Esto significa que tus datos, como tus credenciales, se transmiten de forma segura y están protegidos mediante cifrado, manteniendo tu información a salvo.
 
 
 
-Pago Seguro: Si decides adquirir una membresía premium o algún servicio adicional, tus transacciones con Stripe y PayPal están igualmente protegidas por HTTPS. Esto garantiza que tus datos de pago no puedan ser interceptados durante la transmisión.
+Pago Seguro: Si decides adquirir una membresía premium o algún servicio adicional, tus transacciones con Paysent y PayPal están igualmente protegidas por HTTPS. Esto garantiza que tus datos de pago no puedan ser interceptados durante la transmisión.
 
 
 
