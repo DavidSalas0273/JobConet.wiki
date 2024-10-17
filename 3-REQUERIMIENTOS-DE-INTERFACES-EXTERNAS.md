@@ -21,9 +21,6 @@ Los usuarios pueden importar fácilmente sus perfiles laborales desde LinkedIn. 
 Con esto, la plataforma se conectará a LinkedIn, permitiendo una integración más directa con los datos laborales relevantes para los usuarios.
 
 
-Integración con Plataformas de Empleo (Indeed API, Glassdoor API): La plataforma permite recibir y compartir ofertas de empleo de Indeed y Glassdoor, ampliando el alcance de las publicaciones de trabajo de las empresas que utilizan nuestros servicios.
-
-
 Métodos de Pago
 Plataformas de Pago (Stripe, PayPal): Los usuarios podrán adquirir membresías premium y servicios adicionales mediante Stripe y PayPal. Estos sistemas gestionan los pagos y garantizan la seguridad en la facturación.
 
