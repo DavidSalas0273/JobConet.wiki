@@ -22,7 +22,7 @@ Con esto, la plataforma se conectará a LinkedIn, permitiendo una integración m
 
 
 Métodos de Pago
-Plataformas de Pago (Stripe, PayPal): Los usuarios podrán adquirir membresías premium y servicios adicionales mediante Stripe y PayPal. Estos sistemas gestionan los pagos y garantizan la seguridad en la facturación.
+Plataformas de Pago (Paysent, PayPal): Los usuarios podrán adquirir membresías premium y servicios adicionales mediante Paysent y PayPal. Estos sistemas gestionan los pagos y garantizan la seguridad en la facturación.
 
 
 Gestión de Comunicaciones
