@@ -1,15 +1,15 @@
-# 3.1 INTERFAS DE USUARIO 
+# 3.1 INTERFAZ DE USUARIO 
 
 ![image](https://github.com/user-attachments/assets/1910f188-6eba-4c09-a10d-7d53b212640d)
 
 
 
-# 3.2 INTERFAS DE HARDWARE
+# 3.2 INTERFAZ DE HARDWARE
 
 NO APLICA
 
 
-# 3.4 INTERFAS DE SOFTWARE
+# 3.4 INTERFAZ DE SOFTWARE
 
 
 Autenticación de Usuarios
@@ -37,7 +37,7 @@ Gestión de Relación con el Usuario
 CRM para Gestión de Relación con el Usuario (Salesforce, HubSpot): Las empresas que publican ofertas de empleo pueden conectar sus cuentas de Salesforce o HubSpot, lo que les permite gestionar de manera efectiva la relación con los candidatos, el seguimiento de postulaciones y el ciclo de contratación.
 
 
-# 3.5 INTERFAS DE COMUNICACION 
+# 3.5 INTERFAZ DE COMUNICACION 
 
 Seguridad en la Plataforma
 Autenticación Segura: Cuando te registras o inicias sesión usando Google, Facebook o Linkening, nuestra plataforma utiliza HTTPS. Esto significa que tus datos, como tus credenciales, se transmiten de forma segura y están protegidos mediante cifrado, manteniendo tu información a salvo.
