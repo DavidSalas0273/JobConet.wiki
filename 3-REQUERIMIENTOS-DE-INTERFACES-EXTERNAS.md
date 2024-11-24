@@ -38,25 +38,22 @@ Las empresas que publiquen ofertas de empleo en la plataforma pueden integrar su
 
 # 3.5 INTERFAZ DE COMUNICACION 
 
-Seguridad en la Plataforma
-Autenticación Segura: Cuando te registras o inicias sesión usando Google, Facebook o Linkening, nuestra plataforma utiliza HTTPS. Esto significa que tus datos, como tus credenciales, se transmiten de forma segura y están protegidos mediante cifrado, manteniendo tu información a salvo.
+## Seguridad en la Plataforma
+### Autenticación Segura:
+Al registrarte o iniciar sesión mediante Google, Facebook o LinkedIn, nuestra plataforma utiliza conexiones protegidas por HTTPS. Esto asegura que tus credenciales se transmitan de forma cifrada, salvaguardando tu información personal durante todo el proceso.
 
+## Pago Seguro:
+Las transacciones realizadas para adquirir membresías premium o servicios adicionales mediante Paysent y PayPal están completamente protegidas gracias al uso de HTTPS. Esto garantiza que tus datos de pago se mantengan confidenciales y no sean interceptados durante la transmisión.
 
+## Intercambio Seguro de Ofertas de Empleo:
+Cuando nos conectamos a plataformas externas como Indeed y Glassdoor para ofrecerte empleos relevantes, utilizamos HTTPS para mantener la seguridad y confidencialidad de toda la información intercambiada.
 
-Pago Seguro: Si decides adquirir una membresía premium o algún servicio adicional, tus transacciones con Paysent y PayPal están igualmente protegidas por HTTPS. Esto garantiza que tus datos de pago no puedan ser interceptados durante la transmisión.
+## Protección en el Almacenamiento de Archivos:
+Tus archivos, como currículums o documentos importantes, se almacenan de forma segura en Amazon S3 y Google Cloud Storage. Las conexiones a estos servicios están protegidas por HTTPS, garantizando que tanto las cargas como las descargas de documentos se realicen de manera segura.
 
+## Mensajería en Tiempo Real:
+La comunicación en tiempo real entre usuarios y empresas es gestionada por servicios como Pusher o SendBird. Estos sistemas emplean protocolos seguros basados en TCP, asegurando conexiones estables y protegidas para enviar y recibir mensajes sin interrupciones.
 
+## Protección Contra Ataques:
+La plataforma está protegida por Cloudflare, que refuerza la seguridad mediante el uso de HTTPS y mitiga ataques DDoS utilizando TCP. Esto garantiza un rendimiento continuo y seguro, incluso en situaciones de tráfico elevado.
 
-Intercambio de Ofertas de Empleo: Cuando nos comunicamos con plataformas como Indeed y Glassdoor para mostrarte ofertas de empleo, utilizamos HTTPS para asegurarnos de que toda la información sobre trabajos y postulaciones se mantenga segura y protegida.
-
-
-
-Almacenamiento de Archivos: Cuando subes o descargas archivos, como tu currículum o documentos, las conexiones a Amazon S3 y Google Cloud Storage están protegidas por HTTPS. Esto garantiza que tu información personal y documentos estén siempre privados y seguros.
-
-
-
-Mensajería en Tiempo Real: Si chateas con empresas o con otros usuarios, utilizamos servicios como Pusher o SendBird. Estos servicios emplean TCP, lo que permite mantener una conexión continua y eficiente para que puedas enviar y recibir mensajes sin interrupciones.
-
-
-
-Protección Contra Ataques: Nuestra plataforma también cuenta con la protección de Cloudflare, que utiliza HTTPS para asegurar el tráfico y TCP para mitigar ataques DDoS. Esto asegura que, incluso en momentos de alto tráfico, nuestra plataforma siga funcionando de manera segura.
