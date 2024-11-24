@@ -12,29 +12,28 @@ NO APLICA
 # 3.4 INTERFAZ DE SOFTWARE
 
 
-Autenticación de Usuarios
-Autenticación mediante Google y Facebook (OAuth): La plataforma permite el registro y la autenticación de usuarios a través de sus cuentas de Google y Facebook. Esta integración es fundamental para ofrecer múltiples opciones de registro, facilitando el acceso a nuevos usuarios.
+## Autenticación de Usuarios
+### Autenticación mediante Google y Facebook (OAuth):
+La plataforma admite registro y acceso de usuarios utilizando sus cuentas de Google y Facebook a través de OAuth. Esta funcionalidad ofrece opciones convenientes para nuevos usuarios, simplificando el proceso de inicio de sesión y mejorando la experiencia del usuario.
 
+## Integración con LinkedIn (LinkedIn Profile API):
+Los usuarios pueden importar automáticamente información de sus perfiles laborales desde LinkedIn, incluyendo experiencia profesional, habilidades y recomendaciones. Esta integración agiliza el proceso de registro y enriquece los perfiles de los usuarios, asegurando que los datos laborales relevantes se integren directamente en la plataforma.
 
-Los usuarios pueden importar fácilmente sus perfiles laborales desde LinkedIn. LinkedIn API, más específicamente el LinkedIn Profile API., lo que incluye experiencia profesional, habilidades y recomendaciones. Esta funcionalidad no solo acelera el proceso de registro, sino que también enriquece la calidad de los perfiles de usuario.
+## Métodos de Pago
+### Plataformas de Pago (Paysent, PayPal):
+La plataforma permite a los usuarios adquirir membresías premium y servicios adicionales mediante Paysent y PayPal. Estas opciones de pago proporcionan flexibilidad, seguridad y confianza en la gestión de transacciones.
 
-Con esto, la plataforma se conectará a LinkedIn, permitiendo una integración más directa con los datos laborales relevantes para los usuarios.
+## Gestión de Comunicaciones
+### Plataformas de Envío de Correos (SendGrid, Amazon SES):
+Para garantizar una comunicación eficiente con los usuarios, se utilizan servicios como SendGrid o Amazon SES. Estas herramientas permiten enviar notificaciones clave, como confirmaciones de registro, actualizaciones de cuenta y alertas de empleo, de manera segura y confiable.
 
+## Almacenamiento de Archivos
+### Almacenamiento en la Nube (Amazon S3, Google Cloud Storage):
+Todos los archivos subidos por los usuarios, incluidos currículos e imágenes de perfil, se almacenan en servicios de nube como Amazon S3 o Google Cloud Storage. Estas soluciones garantizan un almacenamiento seguro, escalable y de alta disponibilidad.
 
-Métodos de Pago
-Plataformas de Pago (Paysent, PayPal): Los usuarios podrán adquirir membresías premium y servicios adicionales mediante Paysent y PayPal. Estos sistemas gestionan los pagos y garantizan la seguridad en la facturación.
-
-
-Gestión de Comunicaciones
-Plataformas de Envío de Correos (SendGrid, Amazon SES): Para gestionar la comunicación con los usuarios, la plataforma utiliza SendGrid o Amazon SES para enviar notificaciones de registro, actualizaciones de cuenta y avisos de empleo de manera eficiente y efectiva.
-
-
-Almacenamiento de Archivos
-Almacenamiento en la Nube (Amazon S3, Google Cloud Storage): Todos los documentos subidos por los usuarios, incluidos currículos e imágenes de perfil, son almacenados de forma segura y escalable en Amazon S3 o Google Cloud Storage.
-
-
-Gestión de Relación con el Usuario
-CRM para Gestión de Relación con el Usuario (Salesforce, HubSpot): Las empresas que publican ofertas de empleo pueden conectar sus cuentas de Salesforce o HubSpot, lo que les permite gestionar de manera efectiva la relación con los candidatos, el seguimiento de postulaciones y el ciclo de contratación.
+## Gestión de la Relación con los Usuarios
+### CRM para Empresas (Salesforce, HubSpot):
+Las empresas que publiquen ofertas de empleo en la plataforma pueden integrar sus sistemas CRM, como Salesforce o HubSpot. Esto les permite gestionar de manera efectiva la relación con los candidatos, realizar seguimiento de postulaciones y optimizar sus procesos de contratación.
 
 
 # 3.5 INTERFAZ DE COMUNICACION 
