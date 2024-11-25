@@ -25,16 +25,18 @@ Disponibilidad laboral actualizada: El usuario debe indicar si está disponible 
 
 
 ## 6.2 Perfiles Técnicos
-Portfolio:
+
+### Portfolio:
 El usuario debe presentar al menos 3 proyectos relevantes que muestren sus habilidades en acción. Cada proyecto debe incluir enlaces accesibles, una descripción detallada del impacto del proyecto en el negocio, y ejemplos de resultados medibles (por ejemplo, aumento de ventas, optimización de procesos).
 
-### Habilidades Técnicas:
-
+### Habilidades Técnicas: 
 El usuario deberá realizar una autoevaluación de habilidades en diversas tecnologías clave (lenguajes de programación, herramientas, frameworks, etc.), indicando el número de años de experiencia y el nivel de competencia (básico, intermedio, avanzado).
 
-Certificaciones: El usuario podrá adjuntar certificaciones obtenidas en plataformas reconocidas (Ej: Coursera, Udemy, etc.), con validación automática cuando sea posible.
+### Certificaciones: 
+El usuario podrá adjuntar certificaciones obtenidas en plataformas reconocidas (Ej: Coursera, Udemy, etc.), con validación automática cuando sea posible.
 
-Badges: Los usuarios podrán ganar badges de validación otorgados por otros profesionales de la comunidad (mediante una validación de pares) sobre habilidades específicas o logros obtenidos, como participación en proyectos, resoluciones de problemas complejos, etc.
+### Badges: 
+Los usuarios podrán ganar badges de validación otorgados por otros profesionales de la comunidad (mediante una validación de pares) sobre habilidades específicas o logros obtenidos, como participación en proyectos, resoluciones de problemas complejos, etc.
 
 ## 6.3 Ofertas de Trabajo
 ### Requisitos de las Ofertas:
